@@ -1,4 +1,4 @@
-# TMDB Movie Data Analysis & Machine Learning
+# TMDB Movie Data Analysis & Machine Learning Project
 
 **Course:** Programming for AI  
 **Instructor:** Mahhek Tahir  
