@@ -24,7 +24,7 @@ TMDB-Movie-Project/
 │   ├── 02_eda_and_cleaning.ipynb       # Cleaning, EDA, skewness, IQR capping & encoding
 │   └── 03_model_training.ipynb         # Train/test split, models, tuning & advanced techniques
 └── reports/
-    └── final_report.pdf                # Final project report
+    └── TMDB Movie Project Report.pdf                # Final project report
 ```
 
 ## Pipeline Summary
